@@ -2,7 +2,7 @@ Hi!
 
 Over the last 1 plus years, since the initial release of this library, I have spent time adding new features, fixing bugs (at times bugs that were introduced by new features, I know... if only I had time to add test cases), answering questions, and saying thank you to the the wonderful contributors.
 
-Why am I saying this? because I have now reached a point where I need to move on, so I won't be maintaining this project anymore, that is why I wanted to give you a detailed description of the inner-workings of this library so that you can download the code and make it work for your need, and perhaps even make it work with Kotlin (now that it is a first class language).
+Why am I saying this? because I have now reached a point where I need to move on, so I won't be maintaining this project anymore, that is why I wanted to give you a detailed description of the inner-workings of this library so that you can download the code and make it work for your need, and perhaps even make it work with Kotlin (now that it is a first-class language).
 
 ## How it all started
 
