@@ -37,7 +37,7 @@ And like this when the search is focused and there are suggestions:
 
 ## Solution
 
-Separate the view into two different sections, the search bar section and the suggestion section. The suggestions section will be positioned at the bottom of the search bar by using a `LinearLayout`. The suggestions section will be a simple `FrameLayout` that will be `invisible` at all times, and this layout will hold the `CardView` that will hold the suggestions `RecyclerView`. When the view initializes, the `CardView` will position itself at a `translationY` of `-cardViewHeight` that will make it go completely out of the bounds of the suggestions section. When suggestions need to be shown, we will animate down the `CardView`'s `translationY` so that the items in its child `RecyclerView` are visible.
+Separate the view into two different sections, the search bar section and the suggestions section. The suggestions section will be positioned at the bottom of the search bar by using a `LinearLayout`. The suggestions section will be a simple `FrameLayout` that will be `invisible` at all times, and this layout will hold the `CardView` that will hold the suggestions `RecyclerView`. When the view initializes, the `CardView` will position itself at a `translationY` of `-cardViewHeight` that will make it go completely out of the bounds of the suggestions section. When suggestions need to be shown, we will animate down the `CardView`'s `translationY` so that the items in its child `RecyclerView` are visible.
 
 To make sense out of all of this, here are some illustrations: 
 
