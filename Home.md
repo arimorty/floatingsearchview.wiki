@@ -85,5 +85,9 @@ We [update our adapter](https://github.com/arimorty/floatingsearchview/blob/mast
 That basically sums up the core of the library, everything else is pretty standard, so you can figure it out, there are comments where I thought it was warranted. 
 
 Another challenge was to get around the aforementioned `CardView` round corners issue. For that, have a look at some of the comments [here](https://github.com/arimorty/floatingsearchview/blob/master/library/src/main/java/com/arlib/floatingsearchview/FloatingSearchView.java#L399).
-...
+
+.
+.
+.
+
 Thanks for reading and contributing to this library (and others)!
