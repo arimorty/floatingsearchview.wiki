@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 Hi!
 
 Over the last 1 plus years, since the initial release of this library, I have spent time adding new features, fixing bugs (at times bugs that were introduced by new features, I know... if only I had time to add test cases), answering questions, and saying thank you to the the wonderful contributors.
